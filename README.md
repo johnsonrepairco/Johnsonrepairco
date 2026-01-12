@@ -1,16 +1,22 @@
-## Hi there 👋
+Johnson Repair Co.
 
-<!--
-**johnsonrepairco/Johnsonrepairco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Oklahoma’s Reliable Handyman
 
-Here are some ideas to get you started:
+Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Home Repair
+Maintenance & Upkeep
+Electrical & Plumbing
+Carpentry & Woodwork
+Outdoor Fixes
+Contact
+
+Marshall Johnson – Owner / Handyman
+
+Phone: (580) 229 7008
+
+Email: marshall@johnsonrepairco.com
+
+Scan the QR code below to visit our website:
+
+QR Code
